@@ -118,7 +118,9 @@
 
 ## 🔒 Repository
 
-（現在準備中）
+- 📦 **Repository**： [GitHubはこちら](https://github.com/arukuArupaka/giraffe)
+
+> ※本プロジェクトはサークルでのチーム開発として実施したため、リポジトリはサークルのGitHubアカウントで管理されています。
 
 ---
 
